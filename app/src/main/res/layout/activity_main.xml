@@ -20,7 +20,7 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="4dp"
         android:layout_marginBottom="32dp"
-        android:text="Video Live Wallpaper • Made by Utkarsh"
+        android:text="Video Live Wallpaper"
         android:textColor="#8FA1B8"
         android:textSize="14sp" />
 
