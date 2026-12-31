@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Uk" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/uk_primary</item>
+        <item name="colorOnPrimary">@color/uk_on_primary</item>
+        <item name="colorPrimaryContainer">@color/uk_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/uk_on_primary_container</item>
+
+        <item name="colorSecondary">@color/uk_secondary</item>
+        <item name="colorOnSecondary">@color/uk_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/uk_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/uk_on_secondary_container</item>
+
+        <item name="android:colorBackground">@color/uk_bg_obsidian</item>
+        <item name="colorSurface">@color/uk_surface</item>
+        <item name="colorSurfaceContainer">@color/uk_surface_card</item>
+        <item name="colorSurfaceContainerHigh">@color/uk_surface_elevated</item>
+        <item name="colorSurfaceVariant">@color/uk_surface_elevated</item>
+        <item name="colorOnSurface">@color/uk_text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/uk_text_secondary</item>
+        <item name="colorOutline">@color/uk_outline</item>
+
+        <item name="android:statusBarColor">@color/uk_bg_obsidian</item>
+        <item name="android:navigationBarColor">@color/uk_bg_obsidian</item>
+    </style>
+
+    <style name="Widget.Uk.SegmentedButton" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minHeight">42dp</item>
+        <item name="android:paddingStart">10dp</item>
+        <item name="android:paddingEnd">10dp</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:maxLines">1</item>
+        <item name="strokeColor">@color/uk_outline</item>
+    </style>
+</resources>

@@ -5,33 +5,60 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <!-- Bold geometric U -->
-    <path
-        android:pathData="M28,34 L36,34 L36,56 C36,61.5 39.2,65 44,65 C48.8,65 52,61.5 52,56 L52,34 L60,34 L60,56 C60,66.2 53.2,73 44,73 C34.8,73 28,66.2 28,56 Z">
+
+    <!-- Geometric U strictly inside 66dp safe zone (bounds 30..51.5 x 36..72) -->
+    <path android:pathData="M30,36 L36.5,36 L36.5,58 C36.5,62.4 38.4,65.5 40.75,65.5 C43.1,65.5 45,62.4 45,58 L45,36 L51.5,36 L51.5,58 C51.5,66.4 46.9,72 40.75,72 C34.6,72 30,66.4 30,58 Z">
         <aapt:attr name="android:fillColor">
             <gradient
-                android:startX="28"
-                android:startY="34"
-                android:endX="60"
-                android:endY="73"
+                android:endX="51.5"
+                android:endY="72"
+                android:startX="30"
+                android:startY="36"
                 android:type="linear">
-                <item android:offset="0" android:color="#00F5A0" />
-                <item android:offset="1" android:color="#00D9F5" />
+                <item
+                    android:color="#00F5A0"
+                    android:offset="0" />
+                <item
+                    android:color="#00D9F5"
+                    android:offset="1" />
             </gradient>
         </aapt:attr>
     </path>
-    <!-- Bold geometric k -->
-    <path
-        android:pathData="M65,34 L72.5,34 L72.5,53 L81,43 L89,43 L78.5,55.2 L89.5,73 L80.8,73 L73.2,60.2 L72.5,61 L72.5,73 L65,73 Z">
+
+    <!-- Geometric k strictly inside 66dp safe zone (bounds 56.5..78.5 x 36..72) -->
+    <path android:pathData="M56.5,36 L63,36 L63,54.8 L71.2,44 L78.5,44 L69.2,55.8 L78.5,72 L71.2,72 L64.4,59.8 L63,61.6 L63,72 L56.5,72 Z">
         <aapt:attr name="android:fillColor">
             <gradient
-                android:startX="65"
-                android:startY="34"
-                android:endX="89.5"
-                android:endY="73"
+                android:endX="78.5"
+                android:endY="72"
+                android:startX="56.5"
+                android:startY="36"
                 android:type="linear">
-                <item android:offset="0" android:color="#FFD60A" />
-                <item android:offset="1" android:color="#FF9F0A" />
+                <item
+                    android:color="#FFD60A"
+                    android:offset="0" />
+                <item
+                    android:color="#FF9F0A"
+                    android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Subtle prism bevel accent diamond above k -->
+    <path android:pathData="M74.5,36 L77.5,39 L74.5,42 L71.5,39 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="77.5"
+                android:endY="42"
+                android:startX="71.5"
+                android:startY="36"
+                android:type="linear">
+                <item
+                    android:color="#00F5A0"
+                    android:offset="0" />
+                <item
+                    android:color="#FFD60A"
+                    android:offset="1" />
             </gradient>
         </aapt:attr>
     </path>

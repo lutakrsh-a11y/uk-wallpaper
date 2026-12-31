@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Monochrome U matching foreground geometry inside safe zone -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M30,36 L36.5,36 L36.5,58 C36.5,62.4 38.4,65.5 40.75,65.5 C43.1,65.5 45,62.4 45,58 L45,36 L51.5,36 L51.5,58 C51.5,66.4 46.9,72 40.75,72 C34.6,72 30,66.4 30,58 Z" />
+
+    <!-- Monochrome k matching foreground geometry inside safe zone -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M56.5,36 L63,36 L63,54.8 L71.2,44 L78.5,44 L69.2,55.8 L78.5,72 L71.2,72 L64.4,59.8 L63,61.6 L63,72 L56.5,72 Z" />
+
+    <!-- Monochrome prism accent diamond -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M74.5,36 L77.5,39 L74.5,42 L71.5,39 Z" />
+</vector>

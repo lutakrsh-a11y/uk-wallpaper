@@ -1,0 +1,22 @@
+[package]
+name = "uk_engine"
+version = "2.0.0"
+edition = "2021"
+description = "Native wallpaper planning, pacing, shader, and procedural rendering engine for Uk Live Wallpaper"
+
+[lib]
+name = "uk_engine"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+jni = "0.21"
+
+[[bench]]
+name = "engine_bench"
+harness = false
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = "symbols"

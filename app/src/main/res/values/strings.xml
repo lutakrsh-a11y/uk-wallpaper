@@ -1,5 +1,44 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Uk</string>
-    <string name="wallpaper_desc">Uk — Smooth Video Live Wallpaper</string>
+    <string name="app_subtitle">Live Wallpaper Engine</string>
+    <string name="brand_logo_desc">Uk brand emblem</string>
+
+    <string name="wallpaper_desc">Uk — Ultra-Efficient Video &amp; Shader Live Wallpaper</string>
+    <string name="wallpaper_lock_label">Uk Lock</string>
+    <string name="wallpaper_lock_desc">Uk Lock — Dedicated Lock Screen Live Wallpaper</string>
+
+    <string name="oem_badge_default">Adaptive Engine Ready</string>
+
+    <string name="tab_home">Home Screen</string>
+    <string name="tab_lock">Lock Screen</string>
+    <string name="label_link_screens">Use same wallpaper on Home &amp; Lock</string>
+
+    <string name="label_presets">Built-in Presets</string>
+    <string name="preset_aurora">Aurora</string>
+    <string name="preset_emerald">Emerald</string>
+    <string name="preset_solar">Solar</string>
+
+    <string name="btn_pick_video">Pick Video</string>
+    <string name="status_default">Obsidian Aurora preset active • Ready</string>
+
+    <string name="label_power_mode">Power Profile</string>
+    <string name="power_quality">Quality</string>
+    <string name="power_balanced">Balanced</string>
+    <string name="power_eco">Eco</string>
+
+    <string name="label_scale_mode">Fit &amp; Crop</string>
+    <string name="scale_fill">Smart Fill</string>
+    <string name="scale_crop">Center Crop</string>
+    <string name="scale_fit">Fit</string>
+
+    <string name="label_dim_slider">AMOLED Dim</string>
+    <string name="dim_value_default">0%</string>
+
+    <string name="telemetry_title">Power &amp; Frame Telemetry</string>
+    <string name="telemetry_default">Engine ready • 0% GPU draw when hidden</string>
+
+    <string name="btn_apply_live">Apply Live Wallpaper</string>
+    <string name="btn_apply_lock_live">Set Live Lock Screen</string>
+    <string name="btn_apply_lock_frame">Set Static Lock Frame</string>
 </resources>

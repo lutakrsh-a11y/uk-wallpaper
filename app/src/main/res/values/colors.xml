@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="uk_bg_obsidian">#060913</color>
+    <color name="uk_surface">#0E1422</color>
+    <color name="uk_surface_card">#141C2E</color>
+    <color name="uk_surface_elevated">#1B263B</color>
+    <color name="uk_outline">#2A3752</color>
+
+    <color name="uk_primary">#00E5B0</color>
+    <color name="uk_on_primary">#03221A</color>
+    <color name="uk_primary_container">#0C3B34</color>
+    <color name="uk_on_primary_container">#8CFFDF</color>
+
+    <color name="uk_secondary">#FFB800</color>
+    <color name="uk_on_secondary">#261A00</color>
+    <color name="uk_secondary_container">#3B2B08</color>
+    <color name="uk_on_secondary_container">#FFE082</color>
+
+    <color name="uk_text_primary">#F3F6FC</color>
+    <color name="uk_text_secondary">#9FB0C7</color>
+    <color name="uk_text_muted">#6E819C</color>
+</resources>

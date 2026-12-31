@@ -1,0 +1,19 @@
+# Rust build artifacts
+rust/uk_engine/target/
+
+# Android / Gradle build outputs
+app/build/
+build/
+.gradle/
+app/src/main/jniLibs/
+
+# Packages & signing artifacts
+*.apk
+*.p12
+*.jks
+
+# OS & IDE files
+.DS_Store
+.idea/
+*.iml
+local.properties
