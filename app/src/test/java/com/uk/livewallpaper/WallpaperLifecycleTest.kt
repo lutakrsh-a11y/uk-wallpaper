@@ -70,7 +70,7 @@ class WallpaperLifecycleTest {
         store.setLinked(false)
 
         val km = context.getSystemService(Context.KEYGUARD_SERVICE) as KeyguardManager
-        shadowOf(km).setIsKeyguardLocked(false)
+        shadowOf(km).setKeyguardLocked(false)
 
         val controller = Robolectric.buildService(UkWallpaperService::class.java).create()
         val service = controller.get()
@@ -94,7 +94,7 @@ class WallpaperLifecycleTest {
             val homeSize = holder.fixedSizes.last()
 
             // Simulate locking the device and screen turning on -> should switch to LOCK (Eco) profile
-            shadowOf(km).setIsKeyguardLocked(true)
+            shadowOf(km).setKeyguardLocked(true)
             context.sendBroadcast(Intent(Intent.ACTION_SCREEN_ON).setPackage(context.packageName))
             engine.onVisibilityChanged(true)
 
@@ -105,7 +105,7 @@ class WallpaperLifecycleTest {
             )
 
             // Unlock -> returns to HOME Quality profile
-            shadowOf(km).setIsKeyguardLocked(false)
+            shadowOf(km).setKeyguardLocked(false)
             engine.onVisibilityChanged(true)
             val unlockedSize = holder.fixedSizes.last()
             assertEquals(homeSize, unlockedSize)
@@ -134,7 +134,7 @@ class WallpaperLifecycleTest {
         )
 
         val km = context.getSystemService(Context.KEYGUARD_SERVICE) as KeyguardManager
-        shadowOf(km).setIsKeyguardLocked(false)
+        shadowOf(km).setKeyguardLocked(false)
 
         val controller = Robolectric.buildService(UkLockWallpaperService::class.java).create()
         val service = controller.get()
