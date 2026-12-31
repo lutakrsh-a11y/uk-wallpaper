@@ -195,7 +195,7 @@ class VideoDecoderSession(
                     ce.isTransient ||
                         ce.isRecoverable ||
                         (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M &&
-                            ce.errorCode == MediaCodec.CodecException.ERROR_INSUFFICIENT_RESOURCES)
+                            ce.errorCode == MediaCodec.CodecException.ERROR_INSUFFICIENT_RESOURCE)
                     )
                 runCatching { codec?.stop() }
                 runCatching { codec?.release() }
